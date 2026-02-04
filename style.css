@@ -1,0 +1,49 @@
+body {
+    font-family: sans-serif;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.game {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    width: 300px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#word {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 20px 0;
+    cursor: pointer;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    font-size: 18px;
+}
+
+#startBtn {
+    font-size: 24px;
+    padding: 10px 20px;
+    background: #4CAF50;
+    color: white;
+    cursor: pointer;
+    margin: 20px 0;
+    transition: 0.2s;
+}
+
+#startBtn:hover {
+    transform: scale(1.1);
+    background: #45a049;
+}
+
+.hidden {
+    display: none;
+}
